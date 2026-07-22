@@ -1,0 +1,237 @@
+/* Project SHIELD - Dark Command Center Theme */
+
+/* Import monospace + display fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* ---- Global Overrides ---- */
+.stApp {
+    background-color: #0a0a0f;
+    color: #e0e0e0;
+}
+
+header[data-testid="stHeader"] {
+    background-color: #0a0a0f;
+    border-bottom: 1px solid #1a1a2e;
+}
+
+/* ---- Sidebar ---- */
+section[data-testid="stSidebar"] {
+    background-color: #0d0d14;
+    border-right: 1px solid #1a1a2e;
+}
+
+section[data-testid="stSidebar"] .stMarkdown p,
+section[data-testid="stSidebar"] .stMarkdown li {
+    color: #b0b0c0;
+    font-size: 0.9rem;
+}
+
+/* ---- Typography ---- */
+h1, h2, h3, h4 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: -0.02em;
+}
+
+h1 {
+    background: linear-gradient(135deg, #00d4ff, #7b61ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-size: 2rem;
+    padding-bottom: 0.5rem;
+}
+
+p, li, span, label {
+    font-family: 'Inter', sans-serif;
+    color: #c0c0d0;
+}
+
+code, pre {
+    font-family: 'JetBrains Mono', monospace;
+}
+
+/* ---- Tabs ---- */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 0;
+    border-bottom: 1px solid #1a1a2e;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background-color: transparent;
+    color: #808090;
+    border: none;
+    border-bottom: 2px solid transparent;
+    padding: 12px 24px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+}
+
+.stTabs [data-baseweb="tab"]:hover {
+    color: #00d4ff;
+}
+
+.stTabs [aria-selected="true"] {
+    color: #00d4ff;
+    border-bottom-color: #00d4ff;
+    background-color: rgba(0, 212, 255, 0.05);
+}
+
+/* ---- Text Area & Inputs ---- */
+.stTextArea textarea,
+.stTextInput input {
+    background-color: #12121a;
+    border: 1px solid #2a2a3e;
+    color: #e0e0e0;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.85rem;
+    border-radius: 2px;
+}
+
+.stTextArea textarea:focus,
+.stTextInput input:focus {
+    border-color: #00d4ff;
+    box-shadow: 0 0 8px rgba(0, 212, 255, 0.2);
+}
+
+/* ---- Buttons ---- */
+.stButton > button {
+    background: linear-gradient(135deg, #00d4ff, #0099cc);
+    color: #000000;
+    border: none;
+    border-radius: 2px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 10px 28px;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover {
+    background: linear-gradient(135deg, #33ddff, #00bbee);
+    box-shadow: 0 0 16px rgba(0, 212, 255, 0.4);
+    transform: translateY(-1px);
+}
+
+/* Danger button variant via custom class */
+.danger-btn > button {
+    background: linear-gradient(135deg, #ff2d55, #cc0033);
+    color: #ffffff;
+}
+
+.danger-btn > button:hover {
+    box-shadow: 0 0 16px rgba(255, 45, 85, 0.4);
+}
+
+/* ---- Metric Cards ---- */
+[data-testid="stMetric"] {
+    background-color: #12121a;
+    border: 1px solid #1a1a2e;
+    border-radius: 2px;
+    padding: 16px;
+}
+
+[data-testid="stMetricValue"] {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+[data-testid="stMetricLabel"] {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #808090;
+}
+
+/* ---- JSON / Code blocks ---- */
+.stJson, pre {
+    background-color: #0d0d14;
+    border: 1px solid #1a1a2e;
+    border-radius: 2px;
+}
+
+/* ---- File uploader ---- */
+[data-testid="stFileUploader"] {
+    background-color: #12121a;
+    border: 1px dashed #2a2a3e;
+    border-radius: 2px;
+}
+
+[data-testid="stFileUploader"]:hover {
+    border-color: #00d4ff;
+}
+
+/* ---- Select box / Dropdown ---- */
+.stSelectbox > div > div {
+    background-color: #12121a;
+    border-color: #2a2a3e;
+    color: #e0e0e0;
+}
+
+/* ---- Expander ---- */
+.streamlit-expanderHeader {
+    background-color: #12121a;
+    border: 1px solid #1a1a2e;
+    border-radius: 2px;
+    color: #e0e0e0;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+}
+
+/* ---- Alert / Status Boxes ---- */
+.threat-critical {
+    background-color: rgba(255, 45, 85, 0.1);
+    border-left: 4px solid #ff2d55;
+    padding: 16px;
+    margin: 12px 0;
+    border-radius: 0 2px 2px 0;
+}
+
+.threat-safe {
+    background-color: rgba(48, 209, 88, 0.1);
+    border-left: 4px solid #30d158;
+    padding: 16px;
+    margin: 12px 0;
+    border-radius: 0 2px 2px 0;
+}
+
+.threat-monitor {
+    background-color: rgba(255, 159, 10, 0.1);
+    border-left: 4px solid #ff9f0a;
+    padding: 16px;
+    margin: 12px 0;
+    border-radius: 0 2px 2px 0;
+}
+
+/* ---- Scrollbar ---- */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #0a0a0f;
+}
+::-webkit-scrollbar-thumb {
+    background: #2a2a3e;
+    border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #3a3a4e;
+}
+
+/* ---- Divider ---- */
+hr {
+    border-color: #1a1a2e;
+}
+
+/* ---- Spinner ---- */
+.stSpinner > div {
+    border-top-color: #00d4ff;
+}
